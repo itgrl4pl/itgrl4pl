@@ -1,5 +1,5 @@
 <h1>Apple L. Donato</h1>
-<h3>Business Analytics Specialist & Data Engineer</h3>
+<h3>Cybersecurity Analyst & Data Engineer</h3>
 
 <p align="left">
   Building automated data cleaning pipelines, structural ETL frameworks, and interactive business intelligence systems to convert raw organizational assets into measurable economic leverage.
